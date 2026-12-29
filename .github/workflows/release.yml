@@ -1,0 +1,64 @@
+# Tests every push to the main branch, and releases it to tarokka.com. It starts to release after
+# `pnpm prod setup` saves the variable AWS_ROLE_ARN, so in a fork it only runs the tests.
+#
+# To go back to an earlier version, run this workflow from the Actions page with that commit.
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: The full ID of the commit to release. Empty means the newest one.
+        type: string
+
+# One at a time, and never stop one that is halfway through.
+concurrency:
+  cancel-in-progress: false
+  group: release
+
+permissions:
+  contents: read
+
+env:
+  COMMIT: ${{ inputs.commit || github.sha }}
+
+jobs:
+  test:
+    name: Test
+    uses: ./.github/workflows/test.yml
+    with:
+      commit: ${{ inputs.commit }}
+
+  release:
+    name: Release
+    if: vars.AWS_ROLE_ARN != ''
+    needs: test
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ env.COMMIT }}
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          # Without a cache, so that nothing from another run can end up in a release.
+          node-version: 24
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+        env:
+          VITE_VERSION: ${{ env.COMMIT }}
+      # After the build, so that no package can use the credentials.
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          aws-region: us-west-2
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+      - run: node ops/cli.ts release "$COMMIT"
+        env:
+          DISTRIBUTION_ID: ${{ vars.DISTRIBUTION_ID }}

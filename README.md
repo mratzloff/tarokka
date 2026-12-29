@@ -43,6 +43,18 @@ Before you run the browser tests for the first time, run `pnpm exec playwright i
 
 The cards and everything the Dungeon Master reads aloud are in [`src/data.json`](src/data.json). The artwork is in [`src/assets/cards`](src/assets/cards), with one folder for each deck. The build converts it to WebP.
 
+## Releases
+
+Every push to `main` runs all the checks, and then releases the site to tarokka.com. If a check fails, the live site stays as it is. To go back to an earlier version, open the Release workflow on the Actions page, choose "Run workflow", and give the full ID of that commit.
+
+The site is a private S3 bucket behind CloudFront, and [`infra`](infra) describes all of it for [OpenTofu](https://opentofu.org). These commands are only useful for me to manage tarokka.com:
+
+| Command           | Description                                                                        |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| `pnpm prod setup` | Sets up the hosting and the releases, and releases the site. It is safe to repeat. |
+| `pnpm prod plan`  | Shows changes to the hosting.                                                      |
+| `pnpm prod apply` | Shows changes to the hosting, and then makes them.                                 |
+
 ## Credits
 
 Thanks to [@pvrs12](https://github.com/pvrs12/tarokka) for the initial version of the data file and [Nefermais](https://www.reddit.com/user/Nefermais) for the colorized Gale Force Nine deck!
