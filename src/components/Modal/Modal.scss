@@ -1,32 +1,34 @@
-@import '../../assets/css/fonts';
-@import '../../assets/css/mixins';
+@use '../../assets/css/mixins';
 
 .modal-overlay {
     background-color: rgba(0, 0, 0, 0.75);
-    bottom: 0px;
-    left: 0px;
+    box-sizing: border-box;
+    display: grid;
+    inset: 0;
+    overflow: auto;
+    // More space at the bottom, so that the message is a little above the middle.
+    padding: 10px 10px 12vh;
+    place-items: center;
     position: fixed;
-    right: 0px;
-    top: 0px;
+    // In front of the menus of the Dungeon Master's view.
+    z-index: 10;
 }
 
 .modal {
-    @include font-body;
+    @include mixins.font-body;
 
     background-color: #faf7ef;
-    color: #111;
-    height: 225px;
-    margin: 0 auto;
+    box-sizing: border-box;
+    max-width: 500px;
+    min-height: 325px;
     outline-offset: -14px;
     outline: 2px solid #d0b47b;
-    overflow: none;
-    padding: 50px;
-    transform: translate(0, 50vh) translate(0, -65%);
-    width: 400px;
+    padding: clamp(30px, 10vw, 50px);
+    width: 100%;
 
     button {
-        @include button;
-        @include font-body-bold;
+        @include mixins.button;
+        @include mixins.font-body-bold;
 
         background-color: transparent;
         font-size: 16px;
@@ -48,11 +50,11 @@
 
     .modal-content {
         i {
-            @include font-body-italic;
+            @include mixins.font-body-italic;
         }
 
         em {
-            @include font-body-bold-italic;
+            @include mixins.font-body-bold-italic;
         }
     }
 
@@ -61,7 +63,7 @@
         background-position: 150px 0;
         background-repeat: no-repeat;
         color: #d31818;
-        font-family: HerrVonMuellerhoff;
+        font-family: HerrVonMuellerhoff, cursive;
         font-size: 60px;
         line-height: 80px;
         margin-bottom: 10px;

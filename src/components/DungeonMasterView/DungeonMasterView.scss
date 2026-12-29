@@ -1,20 +1,25 @@
-@import '../../assets/css/fonts';
+@use '../../assets/css/mixins';
 
 #dungeon-master-view {
-    @include font-body;
+    @include mixins.font-body;
 
     background-color: #faf7ef;
+    min-height: 100vh;
+
+    a {
+        color: #58170d;
+    }
 
     article {
         padding: 10px 45px 30px;
     }
 
     em {
-        @include font-body-bold-italic;
+        @include mixins.font-body-bold-italic;
     }
 
     h2 {
-        @include font-heading;
+        @include mixins.font-heading;
 
         display: flex;
         align-items: center;
@@ -30,7 +35,7 @@
     }
 
     strong {
-        @include font-body-bold;
+        @include mixins.font-body-bold;
     }
 
     .card {
@@ -63,6 +68,7 @@
 
     .secret {
         margin-top: 12px;
+        white-space: pre-line;
     }
 
     #form {

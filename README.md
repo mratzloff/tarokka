@@ -6,15 +6,14 @@ This is randomized tarokka reading for your online Dungeons & Dragons game, impl
 
 The idea is that you can present the player view over your Google Meet or Zoom call while reading the auto-generated notes that are only visible to you, the Dungeon Master.
 
-***Warning:*** *It goes without saying, but the data file and Dungeon Master's view contain ***massive spoilers*** for players. A warning modal is displayed before opening the Dungeon Master's view.*
+_**Warning:**_ _It goes without saying, but the data file and Dungeon Master's view contain ***massive spoilers*** for players. A warning modal is displayed before opening the Dungeon Master's view._
 
 ## Features
 
 - Artwork from three decks:
-  - The original AD&D Forbidden Lore deck
-  - The fifth edition Gale Force Nine deck
-  - A colorized version of the Gale Force Nine deck
-  - (The third edition Sword & Sorcery deck is coming soon!)
+    - The original AD&D Forbidden Lore deck
+    - The fifth edition Gale Force Nine deck
+    - A colorized version of the Gale Force Nine deck
 - Cards are revealed with a 3D effect
 - Any card can be removed from the deck entirely, to prevent awkward pacing issues with your campaign
 - Each card can be locked, to guarantee that card will always be the one revealed
@@ -22,19 +21,27 @@ The idea is that you can present the player view over your Google Meet or Zoom c
 
 ## What is tarokka?
 
-Tarokka is the tarot equivalent in Barovia, the kingdom ruled by the immortal vampire Strahd from his home in Castle Ravenloft. It's a nerd thing. See the Dungeons & Dragons fifth edition adventure [*Curse of Strahd*](https://smile.amazon.com/Curse-Strahd-Dungeons-Sourcebook-Supplement/dp/0786965983/) for more information.
+Tarokka is the tarot equivalent in Barovia, the kingdom ruled by the immortal vampire Strahd from his home in Castle Ravenloft. It's a nerd thing. See the Dungeons & Dragons fifth edition adventure [_Curse of Strahd_](https://www.amazon.com/dp/0786965983/) for more information.
 
 <img src="./assets/screenshot1.png" alt="Screenshot 1" width="300" height="409" /> <img src="./assets/screenshot2.png" alt="Screenshot 2" width="300" height="409" /> <img src="./assets/screenshot3.png" alt="Screenshot 3" width="300" height="409" />
 
-## Available scripts
+## Development
 
-In the project directory, you can run:
+You need [Node.js](https://nodejs.org) 24 and [pnpm](https://pnpm.io). Run `pnpm install` first, and then:
 
-| Command      | Description                                             |
-|--------------|---------------------------------------------------------|
-| `yarn start` | Runs the app in the development mode.                   |
-| `yarn test`  | Launches the test runner in the interactive watch mode. |
-| `yarn build` | Builds the app for production to the `build` folder.    |
+| Command          | Description                                                                            |
+| ---------------- | -------------------------------------------------------------------------------------- |
+| `pnpm start`     | Runs the app in development mode.                                                      |
+| `pnpm test`      | Runs the tests.                                                                        |
+| `pnpm test:e2e`  | Tests the finished site in Chromium, Firefox, and WebKit. See below for the first run. |
+| `pnpm typecheck` | Checks the types.                                                                      |
+| `pnpm lint`      | Checks the code style. `pnpm format` fixes the formatting.                             |
+| `pnpm build`     | Builds the site in the `build` folder.                                                 |
+| `pnpm preview`   | Runs the site from the `build` folder, and answers like the live site does.            |
+
+Before you run the browser tests for the first time, run `pnpm exec playwright install`.
+
+The cards and everything the Dungeon Master reads aloud are in [`src/data.json`](src/data.json). The artwork is in [`src/assets/cards`](src/assets/cards), with one folder for each deck. The build converts it to WebP.
 
 ## Credits
 

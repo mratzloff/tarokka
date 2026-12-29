@@ -1,3 +1,5 @@
+@use 'sass:map';
+
 $artwork-dimensions: (
     'forbidden-lore': (
         'height': 527px,
@@ -17,9 +19,14 @@ $artwork-dimensions: (
 );
 
 #player-view {
-    background-image: url(../../assets/images/background.jpg);
-    height: 100vh;
-    width: 100vw;
+    // The space around each card. It is smaller on a phone.
+    --space: clamp(8px, 3vw, 20px);
+
+    background-color: #000;
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 50px 0;
+    position: relative;
 
     #cards {
         display: grid;
@@ -27,8 +34,9 @@ $artwork-dimensions: (
             '. b .'
             'a e c'
             '. d .';
+        grid-template-columns: repeat(3, 1fr);
         margin: 0 auto;
-        padding: 50px 0;
+        max-width: 100%;
     }
 
     #tome {
@@ -52,24 +60,32 @@ $artwork-dimensions: (
     }
 
     @each $artwork, $dimensions in $artwork-dimensions {
-        $height: map-get($dimensions, 'height');
-        $scale: map-get($dimensions, 'scale');
-        $width: map-get($dimensions, 'width');
+        $height: map.get($dimensions, 'height');
+        $scale: map.get($dimensions, 'scale');
+        $width: map.get($dimensions, 'width');
 
         #cards.#{$artwork} {
-            width: 3 * (($width * $scale) + 40px);
+            width: calc(3 * (#{$width * $scale} + 2 * var(--space)));
 
-            .card,
-            .card-container {
-                height: $height * $scale;
-                width: $width * $scale;
+            .card {
+                aspect-ratio: calc($width / $height);
             }
         }
     }
 
     .card-container {
-        padding: 20px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: block;
+        min-width: 0;
+        padding: var(--space);
         perspective: 1000px;
+
+        &:focus-visible {
+            outline: 2px solid #d0b47b;
+            outline-offset: -8px;
+        }
 
         &.flipped .card {
             transform: rotateY(180deg);
@@ -77,9 +93,14 @@ $artwork-dimensions: (
     }
 
     .card {
+        display: block;
         position: relative;
         transition: 0.8s;
         transform-style: preserve-3d;
+
+        @media (prefers-reduced-motion: reduce) {
+            transition: none;
+        }
     }
 
     .back,
@@ -93,13 +114,11 @@ $artwork-dimensions: (
         height: 100%;
         left: 0;
         position: absolute;
-        text-align: center;
         top: 0;
         width: 100%;
     }
 
     .back {
-        background-image: url(../../assets/images/back.png);
         z-index: 2;
     }
 

@@ -18,16 +18,13 @@
             {
                 "key": "ghost",
                 "name": "Ghost",
-                "allies": [
-                    "Sir Godfrey Gwilym",
-                    "Sir Klutz"
-                ],
+                "allies": ["Sir Godfrey Gwilym", "Sir Klutz"],
                 "alliesSecretText": [
                     "This card refers to the revenant Sir Godfrey Gwilym (chapter 7, area Q37). Although initially unwilling to accompany the characters, he will do so if the characters convince him that the honor of the Order of the Silver Dragon can be restored with his help. Doing this requires a successful DC 15 Charisma (Persuasion) check.",
                     "This card refers to Sir Klutz the phantom warrior (chapter 4, area K84, crypt 33). If Sir Klutz is Strahd's enemy, then the phantom warrior disappears not after seven days, but only after he or Strahd is reduced to 0 hit points."
                 ],
                 "alliesText": [
-                    "I see a fallen paladin of the fallen order of knights. He lingers like a ghost in a dead dragon's lair.",
+                    "I see a fallen paladin of a fallen order of knights. He lingers like a ghost in a dead dragon's lair.",
                     "Stir the spirit of the clumsy knight whose crypt lies deep within the castle."
                 ],
                 "strahdSecretText": "Strahd faces the characters in the tomb of King Barov and Queen Ravenovia (area K88).",
@@ -36,13 +33,10 @@
             {
                 "key": "innocent",
                 "name": "Innocent",
-                "allies": [
-                    "Parriwimple",
-                    "Ireena Kolyana"
-                ],
+                "allies": ["Parriwimple", "Ireena Kolyana"],
                 "alliesSecretText": [
                     "This card refers to Parriwimple (see chapter 3, area E1). Although he's a simpleton, he won't travel to Castle Ravenloft without good cause. Characters can manipulate him into going by preying on his good heart. For instance, he might go there to help rescue missing Barovians, or to save the life of Ireena Kolyana, who is very beautiful. The characters must somehow deal with Bildrath, Parriwimple's employer, who won't let the foolish boy go to the castle for any reason.",
-                    "This card refers to Ireena Kolyana (chapter 3, area E4). Her brother Ismark, opposes the idea of Ireena's being taken to Castle Ravenloft, but he insists on going there once the characters tell her about the card reading. Ireena won't accompany the characters however, until Kolyan Indirovich's body is laid to rest in the cemetery."
+                    "This card refers to Ireena Kolyana (chapter 3, area E4). Her brother, Ismark, opposes the idea of Ireena's being taken to Castle Ravenloft, but she insists on going there once the characters tell her about the card reading. Ireena won't accompany the characters, however, until Kolyan Indirovich's body is laid to rest in the cemetery."
                 ],
                 "alliesText": [
                     "I see a young man with a kind heart. A mother's boy! He is strong in body but weak of mind. Seek him out in the village of Barovia.",
@@ -54,13 +48,10 @@
             {
                 "key": "marionette",
                 "name": "Marionette",
-                "allies": [
-                    "Pidlwick II",
-                    "Cloven Belview"
-                ],
+                "allies": ["Pidlwick II", "Clovin Belview"],
                 "alliesSecretText": [
-                    "This card refers to Pidlwick II (chapter 4, area K59 & appendix D)",
-                    "This card refers to Cloven Belview (chapter 8, area S17), the two-headed mongrelfolk. Clovin serves the Abbot out of fear and perverse sense of loyalty. His job is to deliver food to the other mongrelfolk, whom he abhors. If abbot still lives, Clovin doesn't want to earn the master's ire by attempting to leave, and he refuses to accompany the characters. But if the Abbot dies, Clovin doesn't have any reason to remain in the abbey, so he's willing to come along if he is bribed with wine. Clovin provides no benefit to the party without his Viol."
+                    "This card refers to Pidlwick II (chapter 4, area K59 & appendix D).",
+                    "This card refers to Clovin Belview (chapter 8, area S17), the two-headed mongrelfolk. Clovin serves the Abbot out of fear and a perverse sense of loyalty. His job is to deliver food to the other mongrelfolk, whom he abhors. If the Abbot still lives, Clovin doesn't want to earn his master's ire by attempting to leave, and he refuses to accompany the characters. But if the Abbot dies, Clovin doesn't have any reason to remain in the abbey, so he's willing to come along if he is bribed with wine. Clovin provides no benefit to the party without his viol."
                 ],
                 "alliesText": [
                     "What horror is this? I see a man made by a man. Ageless and alone, it haunts the towers of the castle.",
@@ -72,14 +63,10 @@
             {
                 "key": "darklord",
                 "name": "Darklord",
-                "allies": [
-                    "No one"
-                ],
-                "alliesSecretText": [
-                    "There is no NPC who can inspire the characters."
-                ],
+                "allies": ["No one"],
+                "alliesSecretText": ["There is no NPC who can inspire the characters."],
                 "alliesText": [
-                    "Ah, the worst of all \"truths\": You must face the evil of this land alone!"
+                    "Ah, the worst of all truths: You must face the evil of this land alone!"
                 ],
                 "strahdSecretText": "Strahd faces the characters in his tomb (area K86).",
                 "strahdText": "He lurks in the depths of darkness, in the one place to which he must return."
@@ -87,29 +74,25 @@
             {
                 "key": "mists",
                 "name": "Mists",
-                "allies": [
-                    "Ezmerelda d'Avenir"
-                ],
+                "allies": ["Ezmerelda d'Avenir"],
                 "alliesSecretText": [
-                    "This card refers to Ezmerelda d'Avenir (appendix D). She can be found in the Abbey of Saint Markovia (see chapter 8, area S19) as well as several other locations throughout Barovia."
+                    "This card refers to Ezmerelda d'Avenir (appendix D). She can be found in the Abbey of Saint Markovia (see chapter 8, area S19), as well as several other locations throughout Barovia."
                 ],
                 "alliesText": [
-                    "A vistana wanders this land alone, searching for her mentor. She does not stay in one place for long. Seek her out at Saint Markovia's abbey, near the mists."
+                    "A Vistana wanders this land alone, searching for her mentor. She does not stay in one place for long. Seek her out at Saint Markovia's abbey, near the mists."
                 ],
-                "strahdSecretText": "This card offers no clue about where the final showdown with Strahd will occur. It can happen anywhere you like in Castle Ravenloft. Alternatively, Madam Eva tells the characters to return to her after at least three days, and she will consult the cards again for them, but only to discern the location of their enemy.",
-                "strahdText": "The cards can't see where the evil lurks. The mists obscure all."
+                "strahdSecretText": "The card offers no clue about where the final showdown with Strahd will occur. It can happen anywhere you like in Castle Ravenloft. Alternatively, Madam Eva tells the characters to return to her after at least three days, and she will consult the cards again for them, but only to discern the location of their enemy.",
+                "strahdText": "The cards can't see where the evil lurks. The mists obscure all!"
             },
             {
                 "key": "executioner",
                 "name": "Executioner",
-                "allies": [
-                    "Ismark Kolyanovich"
-                ],
+                "allies": ["Ismark Kolyanovich"],
                 "alliesSecretText": [
-                    "This card refers to Ismark Kolyanovich (chapter 3, area E2). Ismark won't accompany the characters to Castle Ravenloft until he knows that his sister, Ireena Kolyana, is safe"
+                    "This card refers to Ismark Kolyanovich (chapter 3, area E2). Ismark won't accompany the characters to Castle Ravenloft until he knows that his sister, Ireena Kolyana, is safe."
                 ],
                 "alliesText": [
-                    "Seek out the brother of the devil's bride. They call him \"the lesser,\" but he has a powerful soul"
+                    "Seek out the brother of the devil's bride. They call him \"the lesser,\" but he has a powerful soul."
                 ],
                 "strahdSecretText": "Strahd faces the characters at the overlook (area K6).",
                 "strahdText": "I see a dark figure on a balcony, looking down upon this tortured land with a twisted smile."
@@ -117,35 +100,29 @@
             {
                 "key": "broken-one",
                 "name": "Broken One",
-                "allies": [
-                    "Mad Mage",
-                    "Donavich"
-                ],
+                "allies": ["Mad Mage", "Donavich"],
                 "alliesSecretText": [
                     "This card refers to the Mad Mage of Mount Baratok (chapter 2, area M).",
-                    "This card refers to Donavich, the priest in the village of Barovia (chapter 3, area E5). He will not accompany the characters until his son Doru, is dead and buried."
+                    "This card refers to Donavich, the priest in the village of Barovia (chapter 3, area E5). He will not accompany the characters until his son, Doru, is dead and buried."
                 ],
                 "alliesText": [
                     "Your greatest ally will be a wizard. His mind is broken, but his spells are strong.",
                     "I see a man of faith whose sanity hangs by a thread. He has lost someone close to him."
                 ],
-                "strahdSecretText": "Strahd faces the characters in Sergei's tomb (area K86).",
+                "strahdSecretText": "Strahd faces the characters in Sergei's tomb (area K85).",
                 "strahdText": "He haunts the tomb of the man he envied above all."
             },
             {
                 "key": "tempter",
                 "name": "Tempter",
-                "allies": [
-                    "Arabelle",
-                    "Vasilka"
-                ],
+                "allies": ["Arabelle", "Vasilka"],
                 "alliesSecretText": [
-                    "This card refers to Arabelle (chapter 2, area L). She gladly joins the party. But if she returns to her camp (chapter 5, area N9), her father Luvash, refuses to let her leave.",
-                    "This card refers to Vasilka, the flesh golem (chapter 8, area S13)."
+                    "This card refers to Arabelle (chapter 2, area L). She gladly joins the party. But if she returns to her camp (chapter 5, area N9), her father, Luvash, refuses to let her leave.",
+                    "This card refers to Vasilka the flesh golem (chapter 8, area S13)."
                 ],
                 "alliesText": [
                     "I see a child - a Vistana. You must hurry, for her fate hangs in the balance. Find her at the lake!",
-                    "I hear a wedding bell, or perhaps a death knell. It calls the to a mountainside abbey, wherein you will find a woman who is more than the sum of her parts."
+                    "I hear a wedding bell, or perhaps a death knell. It calls thee to a mountainside abbey, wherein you will find a woman who is more than the sum of her parts."
                 ],
                 "strahdSecretText": "Strahd confronts the characters in the treasury (area K41). \"A woman of great beauty\" refers to the portrait of Tatyana hanging in the castle's study (area K37), which contains a secret door that leads to the treasury.",
                 "strahdText": "I see a secret place - a vault of temptation hidden behind a woman of great beauty. The evil waits atop his tower of treasure."
@@ -153,9 +130,7 @@
             {
                 "key": "beast",
                 "name": "Beast",
-                "allies": [
-                    "Zuleika Toranescu"
-                ],
+                "allies": ["Zuleika Toranescu"],
                 "alliesSecretText": [
                     "This card refers to the werewolf Zuleika Toranescu (chapter 15, area Z7). She will accompany the characters if they promise to avenge her mate, Emil, by killing the leader of her pack, Kiril Stoyanovich."
                 ],
@@ -168,16 +143,13 @@
             {
                 "key": "donjon",
                 "name": "Donjon",
-                "allies": [
-                    "Victor Vallakovich",
-                    "Stella Wachter"
-                ],
+                "allies": ["Victor Vallakovich", "Stella Wachter"],
                 "alliesSecretText": [
                     "This card refers to Victor Vallakovich (chapter 5, area N3t). Realizing that the characters are the key to his salvation, he enthusiastically leaves home and accompanies them to Castle Ravenloft.",
                     "This card refers to Stella Wachter (chapter 5, area N4n). She grants the party no benefit unless her madness is cured. With her wits restored, Stella is happy to join the party and leave her rotten family behind."
                 ],
                 "alliesText": [
-                    "Search for a troubled young man surrounded by wealth and madness. His home is his prison",
+                    "Search for a troubled young man surrounded by wealth and madness. His home is his prison.",
                     "Find a girl driven to insanity, locked in the heart of her dead father's house. Curing her madness is key to your success."
                 ],
                 "strahdSecretText": "Strahd faces the characters in the hall of bones (area K67).",
@@ -186,11 +158,9 @@
             {
                 "key": "raven",
                 "name": "Raven",
-                "allies": [
-                    "Davian Martikov"
-                ],
+                "allies": ["Davian Martikov"],
                 "alliesSecretText": [
-                    "This card refers to Davian Martikov (chapter 12, \"The Wizard of the Wines\"). The old wereraven, realizing that he has a chance to end Strahd's tyranny, leaves his vineyard and winery in the capable hands of his sons, Adrian and Elvir. But before he travels to Castle Ravenloft to face Strahd, Davian insists on reconciling with his third son, Urwin Martikov (chapter 5, area N2)."
+                    "This card refers to Davian Martikov (chapter 12, \"The Wizard of Wines\"). The old wereraven, realizing that he has a chance to end Strahd's tyranny, leaves his vineyard and winery in the capable hands of his sons, Adrian and Elvir. But before he travels to Castle Ravenloft to face Strahd, Davian insists on reconciling with his third son, Urwin Martikov (chapter 5, area N2)."
                 ],
                 "alliesText": [
                     "Find the leader of the feathered ones who live among the vines. Though old, he has one more fight left in him."
@@ -201,11 +171,9 @@
             {
                 "key": "seer",
                 "name": "Seer",
-                "allies": [
-                    "Kasimir Velikov"
-                ],
+                "allies": ["Kasimir Velikov"],
                 "alliesSecretText": [
-                    "This card refers to Kasimir Velikov (chapter 5, area N9a). The dusk elf accompanies the characters to Castle Ravenloft only after they lead him to the Amber Temple and find the means to resurrect his dead sister, Patrina Velikovna."
+                    "This card refers to Kasimir Velikov (chapter 5, area N9a). The dusk elf accompanies the characters to Castle Ravenloft only after they lead him to the Amber Temple and help him find the means to resurrect his dead sister, Patrina Velikovna."
                 ],
                 "alliesText": [
                     "Look for a dusk elf living among the Vistani. He has suffered a great loss and is haunted by dark dreams. Help him, and he will help you in return."
@@ -216,11 +184,9 @@
             {
                 "key": "artifact",
                 "name": "Artifact",
-                "allies": [
-                    "Rictavio"
-                ],
+                "allies": ["Rictavio"],
                 "alliesSecretText": [
-                    "This card refers to Rictavio (appendix D), who can be found at the Blue Water Inn, in Vallaki (chapter 5, area N2). Normally reluctant to accompany the characters, Rictavio changes his tune if the characters tell him about the card reading. He sheds his disguise and introduces himself as Dr. Rudolf van Richten.\n\nThe characters might think that Gadof Blinsky, the toymaker of Vallaki (area N7), is the figure they seek, because he has a pet monkey. If the speak to him about the possibility, Blinsky jokes that he and the monkey are \"old friends,\" but if the characters ask him to come with them to fight Strahd, he politely declines. If the characters tell him about the tarokka reading, Blinsky admits that he acquired the monkey from a half-elf carnival ringmaster named Rictavio."
+                    "This card refers to Rictavio (appendix D), who can be found at the Blue Water Inn in Vallaki (chapter 5, area N2). Normally reluctant to accompany the characters, Rictavio changes his tune if the characters tell him about the card reading. He sheds his disguise and introduces himself as Dr. Rudolph van Richten.\n\nThe characters might think that Gadof Blinsky, the toymaker of Vallaki (area N7), is the figure they seek, because he has a pet monkey. If they speak to him about this possibility, Blinsky jokes that he and the monkey are \"old friends,\" but if the characters ask him to come with them to fight Strahd, he politely declines. If the characters tell him about the tarokka reading, Blinsky admits that he acquired the monkey from a half-elf carnival ringmaster named Rictavio."
                 ],
                 "alliesText": [
                     "Look for an entertaining man with a monkey. This man is more than he seems."
@@ -231,16 +197,13 @@
             {
                 "key": "horseman",
                 "name": "Horseman",
-                "allies": [
-                    "Nikolai Wachter",
-                    "Arrigal"
-                ],
+                "allies": ["Nikolai Wachter", "Arrigal"],
                 "alliesSecretText": [
-                    "This card refers to Nikolai Wachter the elder, who is dead (chapter 5, area N4o). If the characters cast a raise dead spell or a resurrection spell on his preserved corpse, Nikokai (LN male human noble) agrees to help the characters once he feels well enough, despite his wife's protests. Although his family has long supported Strahd, Nikolai came to realize toward the end of his life that Strahd must be destroyed to save Barovia.\n\nIf the characters don't have the means to raise Nikolai from the dead, Rictavio (appendix D) gives them a spell scroll of raise dead if he learns of their need. If they're staying at the Blue Water Inn, he leaves the scroll in one of their rooms.",
-                    "This card refers to the Vistani assassin Arrigal (chapter 5, area N9c). If the characters mention this card reading to him he accepts his fate and accompanies them. If the characters succeed in defeating Strahd, Arrigal betrays and attacks them, believing that he is destined to become Barovia's new lord."
+                    "This card refers to Nikolai Wachter the elder, who is dead (chapter 5, area N4o). If the characters cast a raise dead spell or a resurrection spell on his preserved corpse, Nikolai (LN male human noble) agrees to help the characters once he feels well enough, despite his wife's protests. Although his family has long supported Strahd, Nikolai came to realize toward the end of his life that Strahd must be destroyed to save Barovia.\n\nIf the characters don't have the means to raise Nikolai from the dead, Rictavio (appendix D) gives them a spell scroll of raise dead if he learns of their need. If they're staying at the Blue Water Inn, he leaves the scroll in one of their rooms.",
+                    "This card refers to the Vistani assassin Arrigal (chapter 5, area N9c). If the characters mention this card reading to him, he accepts his fate and accompanies them. If the characters succeed in defeating Strahd, Arrigal betrays and attacks them, believing that he is destined to become Barovia's new lord."
                 ],
                 "alliesText": [
-                    "I see a dead man of noble birth, guarded by his widow. Return to life the dead man's corpse, and he will be your staunch ally.",
+                    "I see a dead man of noble birth, guarded by his widow. Return life to the dead man's corpse, and he will be your staunch ally.",
                     "A man of death named Arrigal will forsake his dark lord to serve your cause. Beware! He has a rotten soul."
                 ],
                 "strahdSecretText": "Strahd faces the characters in his tomb (area K86).",
@@ -252,7 +215,7 @@
                 "key": "swashbuckler",
                 "name": "Swashbuckler",
                 "location": "Castle Ravenloft",
-                "secretText": "The treasure lies in the crypt of Endorovich (chapter4, area K84, crypt 7).",
+                "secretText": "The treasure lies in the crypt of Endorovich (chapter 4, area K84, crypt 7).",
                 "suit": "Coins",
                 "text": "I see the skeleton of a deadly warrior, lying on a bed of stone flanked by gargoyles.",
                 "value": 1
@@ -260,8 +223,8 @@
             {
                 "key": "philanthropist",
                 "name": "Philanthropist",
-                "location": "Village of Kresk",
-                "secretText": "The treasure is in the nursery of the Abbey of Saint Markovia (chapter8, area S23).",
+                "location": "Village of Krezk",
+                "secretText": "The treasure is in the nursery of the Abbey of Saint Markovia (chapter 8, area S23).",
                 "suit": "Coins",
                 "text": "Look to a place where sickness and madness are bred. Where children once cried, the treasure lies still.",
                 "value": 2
@@ -270,7 +233,7 @@
                 "key": "trader",
                 "name": "Trader",
                 "location": "The Wizard of Wines",
-                "secretText": "The treasure lies in the glassblower's workshop in the Wizard of Wines (chapter 12, area W10).",
+                "secretText": "The treasure lies in the glassblower's workshop in the Wizard of Wines winery (chapter 12, area W10).",
                 "suit": "Coins",
                 "text": "Look to the wizard of wines! In wood and sand the treasure hides.",
                 "value": 3
@@ -290,7 +253,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in the crypt of Artank Swilovich (chapter 4, area K84, crypt 5).",
                 "suit": "Coins",
-                "text": "I see a room full of bottles. It is the tomb of a guild member.",
+                "text": "I see a dark room full of bottles. It is the tomb of a guild member.",
                 "value": 5
             },
             {
@@ -341,7 +304,7 @@
             {
                 "key": "monk",
                 "name": "Monk",
-                "location": "Village of Kresk",
+                "location": "Village of Krezk",
                 "secretText": "The treasure lies in the main hall of the Abbey of Saint Markovia (chapter 8, area S13).",
                 "suit": "Glyphs",
                 "text": "The treasure you seek is hidden behind the sun, in the house of a saint.",
@@ -350,8 +313,8 @@
             {
                 "key": "missionary",
                 "name": "Missionary",
-                "location": "Village of Kresk",
-                "secretText": "The treasure is hidden inside on the scarecrows in the garden of the Abbey of Saint Markovia (chapter 8, area S9).",
+                "location": "Village of Krezk",
+                "secretText": "The treasure is hidden inside one of the scarecrows in the garden of the Abbey of Saint Markovia (chapter 8, area S9).",
                 "suit": "Glyphs",
                 "text": "I see a garden dusted with snow, watched over by a scarecrow with a sackcloth grin. Look not to the garden but to the guardian.",
                 "value": 2
@@ -359,7 +322,7 @@
             {
                 "key": "healer",
                 "name": "Healer",
-                "location": "Village of Kresk",
+                "location": "Village of Krezk",
                 "secretText": "The treasure lies beneath the gazebo in the Shrine of the White Sun (chapter 8, area S4).",
                 "suit": "Glyphs",
                 "text": "Look to the west. Find a pool blessed by the light of the white sun.",
@@ -389,14 +352,14 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in Castle Ravenloft's hall of bones (chapter 4, area K67).",
                 "suit": "Glyphs",
-                "text": "I see walls of bones, the chandelier of bones, and table of bones - all that remains of enemies long forgotten.",
+                "text": "I see walls of bones, a chandelier of bones, and a table of bones - all that remains of enemies long forgotten.",
                 "value": 6
             },
             {
                 "key": "charlatan",
                 "name": "Charlatan",
                 "location": "Old Bonegrinder",
-                "secretText": "The treasure lies in the attic of Old Bonegrinder (chapter 6, areas O4).",
+                "secretText": "The treasure lies in the attic of Old Bonegrinder (chapter 6, area O4).",
                 "suit": "Glyphs",
                 "text": "I see a lonely mill on a precipice. The treasure lies within.",
                 "value": 7
@@ -407,14 +370,14 @@
                 "location": "Amber Temple",
                 "secretText": "The treasure lies in the sealed treasury of the Amber Temple (chapter 13, area X40).",
                 "suit": "Glyphs",
-                "text": "What you seek lies in a pile of treasure beyond a set of amber doors.",
+                "text": "What you seek lies in a pile of treasure, beyond a set of amber doors.",
                 "value": 8
             },
             {
                 "key": "traitor",
                 "name": "Traitor",
                 "location": "Town of Vallaki",
-                "secretText": "The treasure is hidden in the master bedroom of the Wachterhaus (chapter 5, area N4o).",
+                "secretText": "The treasure is hidden in the master bedroom of Wachterhaus (chapter 5, area N4o).",
                 "suit": "Glyphs",
                 "text": "Look for a wealthy woman. A staunch ally of the devil, she keeps the treasure under lock and key, with the bones of an ancient enemy.",
                 "value": 9
@@ -425,7 +388,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in Castle Ravenloft's chapel (chapter 4, area K15).",
                 "suit": "Glyphs",
-                "text": "You will find what you seek in the castle, amid the ruins of a place of supplication",
+                "text": "You will find what you seek in the castle, amid the ruins of a place of supplication.",
                 "value": 10
             },
             {
@@ -450,7 +413,7 @@
                 "key": "enchanter",
                 "name": "Enchanter",
                 "location": "Ruins of Berez",
-                "secretText": "The treasure lies under Marina's monument in Berez (chapter 10, area U5). \"The master of the marsh\" refers to Burgomaster Lazlo Ulrich (area U2), whose ghost can point the characters toward the monument.",
+                "secretText": "The treasure lies under Marina's monument in Berez (chapter 10, area U5). \"The master of the marsh\" refers to Burgomaster Lazlo Ulrich (area U2), whose ghost can point characters toward the monument.",
                 "suit": "Stars",
                 "text": "I see a kneeling woman - a rose of great beauty plucked too soon. The master of the marsh knows of whom I speak.",
                 "value": 3
@@ -479,7 +442,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure is hidden in the crypt of Gralmore Nimblenobs (chapter 4, area K84, crypt 37).",
                 "suit": "Stars",
-                "text": "Search for the crypt of the wizard ordinaire. His staff is the key.",
+                "text": "Search for the crypt of a wizard ordinaire. His staff is the key.",
                 "value": 6
             },
             {
@@ -497,7 +460,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in Castle Ravenloft's study (chapter 4, area K37).",
                 "suit": "Stars",
-                "text": "A woman hangs above a roaring fire. Find her and you will find the treasure.",
+                "text": "A woman hangs above a roaring fire. Find her, and you will find the treasure.",
                 "value": 8
             },
             {
@@ -512,7 +475,7 @@
             {
                 "key": "wizard",
                 "name": "Wizard",
-                "location": "Town of Vallaki",
+                "location": "Van Richten's Tower",
                 "secretText": "The treasure lies on the top floor of Van Richten's Tower (chapter 11, area V7).",
                 "suit": "Stars",
                 "text": "Look for a wizard's tower on a lake. Let the wizard's name and servant guide you to that which you seek.",
@@ -533,7 +496,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in Sergei's tomb (chapter 4, area K85).",
                 "suit": "Swords",
-                "text": "I see a sleeping prince, a servant of the light and the brother of darkness. The treasure lies with him.",
+                "text": "I see a sleeping prince, a servant of light and the brother of darkness. The treasure lies with him.",
                 "value": 2
             },
             {
@@ -558,7 +521,7 @@
                 "key": "myrmidon",
                 "name": "Myrmidon",
                 "location": "Werewolf Den",
-                "secretText": "The treasure lies in the shrine of the Mother Night in the werewolf den (chapter 15, area Z7).",
+                "secretText": "The treasure lies in the shrine of Mother Night in the werewolf den (chapter 15, area Z7).",
                 "suit": "Swords",
                 "text": "Look for a den of wolves in the hills overlooking a mountain lake. The treasure belongs to Mother Night.",
                 "value": 5
@@ -569,14 +532,14 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in the crypt of General Kroval \"Mad Dog\" Grislek (chapter 4, area K84, crypt 38).",
                 "suit": "Swords",
-                "text": "Find the Mad Dog's crypt. The treasure lies within, beneath the blackened bones.",
+                "text": "Find the Mad Dog's crypt. The treasure lies within, beneath blackened bones.",
                 "value": 6
             },
             {
                 "key": "hooded-one",
                 "name": "Hooded One",
                 "location": "Amber Temple",
-                "secretText": "The treasure inside the head of a giant statue in the Amber Temple (chapter 13, area X5a).",
+                "secretText": "The treasure is inside the head of the giant statue in the Amber Temple (chapter 13, area X5a).",
                 "suit": "Swords",
                 "text": "I see a faceless god. He awaits you at the end of a long and winding road, deep in the mountains.",
                 "value": 7
@@ -594,7 +557,7 @@
                 "key": "torturer",
                 "name": "Torturer",
                 "location": "Town of Vallaki",
-                "secretText": "The treasure is in the attic of the burgomaster's mansion in Vallaki (chapter 5, area N3s).",
+                "secretText": "The treasure is hidden in the attic of the burgomaster's mansion in Vallaki (chapter 5, area N3s).",
                 "suit": "Swords",
                 "text": "There is a town where all is not well. There you will find a house of corruption, and within, a dark room full of still ghosts.",
                 "value": 9
@@ -605,7 +568,7 @@
                 "location": "Castle Ravenloft",
                 "secretText": "The treasure lies in Strahd's tomb (chapter 4, area K86).",
                 "suit": "Swords",
-                "text": "That which you seek lies in the womb of darkness, the devil's \"lair\": the one place to which he must return.",
+                "text": "That which you seek lies in the womb of darkness, the devil's lair: the one place to which he must return.",
                 "value": 10
             }
         ]
@@ -615,30 +578,35 @@
             "deck": "low",
             "key": "tome",
             "name": "Tome of Strahd",
+            "position": "Left",
             "secretText": "This card tells of history. Knowledge of the ancient will help you better understand your enemy."
         },
         {
             "deck": "low",
             "key": "ravenkind",
             "name": "Holy Symbol of Ravenkind",
+            "position": "Top",
             "secretText": "This card tells of a powerful force for good and protection, a holy symbol of great hope."
         },
         {
             "deck": "low",
             "key": "sunsword",
             "name": "Sunsword",
+            "position": "Right",
             "secretText": "This is a card of power and strength. It tells of a weapon of vengeance: a sword of sunlight."
         },
         {
             "deck": "high",
             "key": "ally",
             "name": "Strahd's Enemy",
+            "position": "Bottom",
             "secretText": "This card sheds light on one who will help you greatly in the battle against darkness."
         },
         {
             "deck": "high",
             "key": "strahd",
             "name": "Strahd",
+            "position": "Center",
             "secretText": "Your enemy is a creature of darkness, whose powers are beyond mortality. This card will lead you to him!"
         }
     ]

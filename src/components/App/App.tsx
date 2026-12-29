@@ -1,71 +1,24 @@
 import './App.scss';
 
-import React from 'react';
-import Modal from 'react-modal';
-import {BrowserRouter, Route, Routes} from 'react-router-dom';
+import type {JSX} from 'react';
+import {BrowserRouter, Route, Routes} from 'react-router';
 
-import data from '../../data.json';
+import {data} from '../../data';
 import DungeonMasterView from '../DungeonMasterView/DungeonMasterView';
+import NotFound from '../NotFound/NotFound';
 import PlayerView from '../PlayerView/PlayerView';
 
-const defaultArtworkKey = 'forbidden-lore';
-
-Modal.setAppElement('#root');
-
-/**
- * The top-level application.
- *
- * @class App
- * @extends {React.Component}
- */
-class App extends React.Component {
-    /**
-     * Called by React to render the component.
-     *
-     * @memberof App
-     */
-    public render = (): JSX.Element => {
-        const artworkKey = this.getArtworkKey();
-
-        return (
-            <BrowserRouter>
-                <Routes>
-                    <Route path="/dm" element={
-                        <DungeonMasterView
-                            artworkKey={artworkKey}
-                            data={data}
-                        />}
-                    />
-                    <Route path="/" element={
-                        <PlayerView
-                            artworkKey={artworkKey}
-                            data={data}
-                        />}
-                    />
-                </Routes>
-            </BrowserRouter>
-        );
-    };
-
-    /**
-     * Returns a valid saved artwork key from local storage, or the default
-     * if none exists.
-     *
-     * @private
-     * @memberof App
-     */
-    private getArtworkKey = (): string => {
-        const storedValue = localStorage.getItem('artwork');
-        if (!storedValue) {
-            return defaultArtworkKey;
-        }
-
-        const index = data.artwork.findIndex(each => {
-            return each.key === storedValue;
-        });
-
-        return (index !== -1) ? storedValue : defaultArtworkKey;
-    };
+/** The top-level application. */
+function App(): JSX.Element {
+    return (
+        <BrowserRouter>
+            <Routes>
+                <Route path="/" element={<PlayerView data={data} />} />
+                <Route path="/dm" element={<DungeonMasterView data={data} />} />
+                <Route path="*" element={<NotFound />} />
+            </Routes>
+        </BrowserRouter>
+    );
 }
 
 export default App;

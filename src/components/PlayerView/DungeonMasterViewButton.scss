@@ -1,15 +1,25 @@
-@import '../../assets/css/fonts';
-@import '../../assets/css/mixins';
-
 #dungeon-master-view-button {
+    background: none;
+    border: none;
     cursor: pointer;
     opacity: 0.5;
+    padding: 0;
     position: absolute;
     right: 30px;
     top: 25px;
     transition: 0.5s;
 
+    &:focus-visible,
     &:hover {
         opacity: 1;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #d0b47b;
+        outline-offset: 5px;
+    }
+
+    img {
+        display: block;
     }
 }

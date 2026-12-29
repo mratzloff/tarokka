@@ -1,0 +1,18 @@
+@use '../../assets/css/mixins';
+
+#not-found {
+    @include mixins.font-body;
+
+    background-color: #faf7ef;
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 20px 45px;
+
+    a {
+        color: #58170d;
+    }
+
+    h1 {
+        @include mixins.font-heading;
+    }
+}

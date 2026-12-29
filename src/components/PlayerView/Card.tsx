@@ -1,78 +1,63 @@
-import React from 'react';
+import {Component, type ReactNode} from 'react';
 
-/**
- * React props for {@link Card}.
- *
- * @interface CardProps
- */
+import {cardBackImage, getCardImage} from '../../cardImages';
+import type {DeckCard, SpreadCard} from '../../types';
+
 interface CardProps {
-    artworkKey: string,
-    card: SpreadCard,
-    draw: HighCard | LowCard,
-};
+    readonly artworkKey: string;
+    readonly card: SpreadCard;
+    /** The card that was drawn for this place, or undefined if there is no reading. */
+    readonly draw: DeckCard | undefined;
+}
 
-/**
- * A tarokka card from either the high or low decks.
- *
- * @class Card
- * @extends {React.Component<CardProps>}
- */
-class Card extends React.Component<CardProps> {
-    /**
-     * Called by React to render the component.
-     *
-     * @memberof Card
-     */
-    public render = (): JSX.Element => {
-        let backgroundImage = '';
+interface CardState {
+    readonly isFlipped: boolean;
+}
 
-        if (this.props.draw) {
-            backgroundImage = this.getCardImage(this.props.draw.key);
+/** A tarokka card in the spread. It starts face down, and a click turns it over. */
+class Card extends Component<CardProps, CardState> {
+    override state: CardState = {isFlipped: false};
+
+    override render(): ReactNode {
+        const {artworkKey, card, draw} = this.props;
+
+        const classes = ['card-container'];
+        if (this.state.isFlipped) {
+            classes.push('flipped');
+        }
+
+        let frontImage: string | undefined;
+        if (draw) {
+            frontImage = `url(${getCardImage(artworkKey, draw.key)})`;
         }
 
         return (
-            <div
-                className="card-container"
-                id={this.props.card.key}
+            <button
+                aria-label={this.getLabel()}
+                className={classes.join(' ')}
+                id={card.key}
                 onClick={this.handleClick}
+                type="button"
             >
-                <div className="card">
-                    <div className="back"></div>
-                    <div className="front" style={{backgroundImage}}></div>
-                </div>
-            </div>
+                <span className="card">
+                    <span className="back" style={{backgroundImage: `url(${cardBackImage})`}} />
+                    <span className="front" style={{backgroundImage: frontImage}} />
+                </span>
+            </button>
         );
-    };
+    }
 
-    /**
-     * Returns a CSS `url` data type ready for setting as a background image.
-     *
-     * @private
-     * @memberof Card
-     */
-    private getCardImage = (key: string): string => {
-        return `url(images/${this.props.artworkKey}/${key}.png)`;
-    };
-
-    /**
-     * Handles a card click to turn the card over.
-     *
-     * @private
-     * @memberof Card
-     */
-    private handleClick = (event: React.MouseEvent<HTMLDivElement, MouseEvent>): void => {
-        if (!event || !event.target) {
-            return;
+    /** Describes the card without the name of its place, because players do not know that yet. */
+    private getLabel(): string {
+        const {card, draw} = this.props;
+        if (this.state.isFlipped && draw) {
+            return `${card.position} card: The ${draw.name}`;
         }
+        return `${card.position} card, face down`;
+    }
 
-        const target = event.target as HTMLDivElement;
-        if (!target.parentElement ||
-            !target.parentElement.parentElement) {
-            return;
-        }
-
-        const grandparent = target.parentElement.parentElement;
-        grandparent.classList.toggle('flipped');
+    private handleClick = (): void => {
+        this.setState(({isFlipped}) => ({isFlipped: !isFlipped}));
     };
 }
 

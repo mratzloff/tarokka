@@ -1,16 +1,19 @@
 import './index.scss';
 
-import React from 'react';
-import ReactDOM from 'react-dom';
+import {StrictMode} from 'react';
+import {createRoot} from 'react-dom/client';
+import Modal from 'react-modal';
 
 import App from './components/App/App';
-import * as serviceWorker from './serviceWorker';
 
-ReactDOM.render(
-    <React.StrictMode>
+const root = document.getElementById('root');
+if (!root) {
+    throw new Error('index.html has no element with the ID "root".');
+}
+
+Modal.setAppElement(root);
+createRoot(root).render(
+    <StrictMode>
         <App />
-    </React.StrictMode>,
-    document.getElementById('root')
+    </StrictMode>,
 );
-
-serviceWorker.unregister();

@@ -1,54 +1,42 @@
-import React from 'react';
-import Select, {GroupBase, OnChangeValue, StylesConfig} from 'react-select';
+import type {JSX} from 'react';
+import Select, {type SingleValue, type StylesConfig} from 'react-select';
 
-/**
- * React props for {@link ArtworkChanger}.
- *
- * @interface ArtworkChangerProps
- */
+import type {Artwork} from '../../types';
+import type {Option} from './options';
+
 interface ArtworkChangerProps {
-    artwork: Artwork[],
-    artworkKey: string,
-    className?: string,
-    onChange?: (option: OnChangeValue<Option, boolean>) => void,
-};
+    readonly artwork: readonly Artwork[];
+    readonly artworkKey: string;
+    readonly className?: string;
+    readonly onChange: (key: string) => void;
+}
 
-/**
- * The artwork changer, which allows users to change the card artwork.
- *
- * @param {ArtworkChangerProps} props
- * @returns {JSX.Element}
- */
+/** Changes the artwork of the cards. */
 function ArtworkChanger(props: ArtworkChangerProps): JSX.Element {
-    const id = 'artwork-changer';
+    const options = props.artwork.map((each): Option => ({label: each.name, value: each.key}));
 
-    const options: Option[] = props.artwork.map(each => {
-        return {label: each.name, value: each.key};
-    });
-
-    const defaultValue = options.find(each => {
-        return each.value === props.artworkKey;
-    });
-
-    const selectStyles = {
-        container: (base: Partial<StylesConfig<Option, boolean, GroupBase<Option>>>) => ({
-            ...base,
-            flex: 1,
-        }),
-    } as any;
+    const handleChange = (option: SingleValue<Option>): void => {
+        if (option) {
+            props.onChange(option.value);
+        }
+    };
 
     return (
         <div className={props.className}>
-            <label htmlFor={id}>Artwork</label>
+            <label htmlFor={ID}>Artwork</label>
             <Select
-                defaultValue={defaultValue}
-                id={id}
-                onChange={props.onChange}
+                inputId={ID}
+                onChange={handleChange}
                 options={options}
-                styles={selectStyles}
+                styles={STYLES}
+                value={options.find(each => each.value === props.artworkKey)}
             />
         </div>
     );
-};
+}
 
 export default ArtworkChanger;
+
+const ID = 'artwork-changer';
+
+const STYLES: StylesConfig<Option, false> = {container: base => ({...base, flex: 1})};

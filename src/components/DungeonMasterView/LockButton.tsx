@@ -1,52 +1,33 @@
 import './LockButton.scss';
 
-import React from 'react';
+import type {JSX} from 'react';
 
-/**
- * React props for {@link LockButton}.
- *
- * @interface LockButtonProps
- */
 interface LockButtonProps {
-    card: SpreadCard,
-    locked?: boolean,
-    onClick?: (card: SpreadCard, locked: boolean) => void,
-};
+    readonly locked: boolean;
+    /** What the button locks, for people who use a screen reader. */
+    readonly name: string;
+    readonly onClick: () => void;
+}
 
-class LockButton extends React.Component<LockButtonProps> {
-    /**
-     * Called by React to render the component.
-     *
-     * @memberof LockButton
-     */
-    public render = (): JSX.Element => {
-        const classes = ['lock'];
-        if (this.props.locked) {
-            classes.push('locked');
-        }
+/** Locks or unlocks a card, so that every reading has the same card in that place. */
+function LockButton({locked, name, onClick}: LockButtonProps): JSX.Element {
+    let className = 'lock';
+    let label = 'Lock';
+    if (locked) {
+        className = 'lock locked';
+        label = 'Unlock';
+    }
 
-        return (
-            <button
-                className={classes.join(' ')}
-                onClick={this.handleClick}
-                type="button"
-            >
-                {this.props.locked ? 'Unlock' : 'Lock'}
-            </button>
-        );
-    };
-
-    /**
-     * Sets appropriate state in response to a lock button click.
-     *
-     * @private
-     * @memberof LockButton
-     */
-    private handleClick = (): void => {
-        if (this.props.onClick) {
-            this.props.onClick(this.props.card, !this.props.locked);
-        }
-    };
+    return (
+        <button
+            aria-label={`${label} ${name}`}
+            className={className}
+            onClick={onClick}
+            type="button"
+        >
+            {label}
+        </button>
+    );
 }
 
 export default LockButton;

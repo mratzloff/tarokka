@@ -1,0 +1,3 @@
+allowBuilds:
+  # Only watches files, and Vite already does that.
+  '@parcel/watcher': false
